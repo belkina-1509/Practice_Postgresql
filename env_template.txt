@@ -1,0 +1,18 @@
+# Параметры подключения к PostgreSQL
+# Скопируйте этот файл в .env и укажите свои значения
+
+# Адрес сервера PostgreSQL
+PG_HOST=localhost
+
+# Порт сервера (по умолчанию 5432)
+PG_PORT=5432
+
+# Имя базы данных
+PG_DATABASE=postgres
+
+# Имя пользователя
+PG_USER=postgres
+
+# Пароль пользователя
+PG_PASSWORD=your_password
+
